@@ -1,6 +1,23 @@
 // Temporary offers stay separate from permanent enrollment and membership sections.
 const sidekicksSignupUrl = 'https://docs.google.com/forms/d/e/1FAIpQLSdlkspLxR5glkGz_iOgDIr5CWPjnzqWe6WcUtSxllFTaL0uAQ/viewform';
 const sidekicksOffers = [{
+  id: 'holiday-special-2026',
+  status: 'active',
+  featured: true,
+  kicker: 'Start as soon as you register',
+  title: 'Holiday New Student Special',
+  description: 'Unlimited classes until Christmas! The sooner you join, the more classes you get.',
+  price: '$199',
+  family: 'Add a family member for only $100',
+  bullets: ['Unlimited classes until Christmas', 'Free uniforms', 'No registration fees'],
+  note: 'Message Master Moe to register for the Holiday Special and confirm your class schedule. You can also register in person.',
+  image: 'images/offers/holiday-special-2026.jpg',
+  imageAlt: 'Moe’s Sidekicks Holiday New Student Special flyer: $199 unlimited classes until Christmas, add a family member for $100, free uniforms and no registration fees.',
+  signupUrl: 'https://m.me/sidekicksmerced',
+  buttonLabel: 'Message Us to Register for the Holiday Special',
+  startsAt: null,
+  endsAt: null
+}, {
   id: 'one-year-paid-in-full-october-2026',
   status: 'active',
   featured: true,
@@ -51,7 +68,7 @@ const sidekicksOffers = [{
   endsAt: null
 }, {
   id: 'four-week-starter-2026',
-  status: 'active',
+  status: 'archived',
   kicker: 'Ready to get started?',
   title: 'Four-Week Starter Special',
   description: 'Start building confidence and a training routine with our introductory four-week offer.',
@@ -85,6 +102,7 @@ const sidekicksOffers = [{
   root.replaceChildren();
   shown.forEach(offer => {
     const card = document.createElement('article');
+    card.id = offer.id;
     card.className = 'offer-card' + (offer.featured ? ' offer-card-featured' : '');
     const header = document.createElement('div');
     header.className = 'offer-card-header';
@@ -105,7 +123,7 @@ const sidekicksOffers = [{
       const flyerLink = document.createElement('a');
       flyerLink.href = offer.image;
       flyerLink.className = 'offer-flyer-link';
-      flyerLink.setAttribute('aria-label', 'View the full one-year special flyer');
+      flyerLink.setAttribute('aria-label', 'View the full ' + offer.title + ' flyer');
       flyerLink.append(picture);
       card.append(flyerLink);
       header.append(heading);
