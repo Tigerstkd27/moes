@@ -1,8 +1,25 @@
 // Temporary offers stay separate from permanent enrollment and membership sections.
 const sidekicksSignupUrl = 'https://docs.google.com/forms/d/e/1FAIpQLSdlkspLxR5glkGz_iOgDIr5CWPjnzqWe6WcUtSxllFTaL0uAQ/viewform';
 const sidekicksOffers = [{
-  id: 'holiday-special-2026',
+  id: 'family-holiday-november-2026',
   status: 'active',
+  featured: true,
+  kicker: 'Register by November 10, 2026',
+  title: 'Family Holiday Special',
+  description: 'Train together with unlimited classes from registration through Christmas.',
+  price: '$249 for a family of 2',
+  family: 'Add a family member for only $50',
+  bullets: ['Unlimited classes now through Christmas', 'Register by November 10, 2026'],
+  note: 'Message Master Moe to register and confirm your class schedule.',
+  image: 'images/offers/family-holiday-november-2026.png',
+  imageAlt: 'Moe’s Sidekicks New Family Holiday Special: $249 for a family of 2, unlimited classes now through Christmas, register by November 10; add a family member for $50.',
+  signupUrl: 'https://m.me/sidekicksmerced',
+  buttonLabel: 'Message Us to Register',
+  startsAt: null,
+  endsAt: '2026-11-11T00:00:00-08:00'
+}, {
+  id: 'holiday-special-2026',
+  status: 'archived',
   featured: true,
   kicker: 'Start as soon as you register',
   title: 'Holiday New Student Special',
