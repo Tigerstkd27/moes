@@ -54,17 +54,17 @@
     @media(max-width:760px) { .offer-card-featured { display:flex; } .offer-flyer-link { margin-bottom:24px; } }
     @media(max-width:760px) { .offer-grid { grid-template-columns:1fr; } .offer-card { padding:24px; } .offer-card-header { gap:14px; } .offer-card img { width:70px;height:70px; } .offer-card h3 { font-size:1.9rem; } }
   </style>
-  <!-- Seasonal Thanksgiving / fall theme. -->
-  <style id="fall-theme">
-    :root { --korean-red:#9b3e1b; --korean-red-dark:#753016; --korean-blue:#6c4b28; --korean-blue-dark:#50371e; --korean-blue-light:#b97c37; --black-primary:#302019; --black-secondary:#452d20; --off-white:#fff8ec; --gold:#e4b768; }
-    .navbar, .navbar.scrolled { background:rgba(48,32,25,.97); }
+  <!-- Seasonal Christmas theme. -->
+  <style id="christmas-theme">
+    :root { --korean-red:#b52538; --korean-red-dark:#8c192a; --korean-blue:#176147; --korean-blue-dark:#0c4432; --korean-blue-light:#8bb79b; --black-primary:#102b23; --black-secondary:#183c30; --off-white:#fffaf0; --gold:#e7c575; }
+    .navbar, .navbar.scrolled { background:rgba(16,43,35,.98); }
     .nav-links a:hover,.nav-links a.active,.hero h1 .highlight-red { color:#ffd18a; }
     .hero { padding:155px 0 110px;min-height:100svh; }
-    .hero-bg { background:radial-gradient(ellipse at 85% 15%,#7a4d24 0,transparent 48%),radial-gradient(ellipse at 10% 90%,#79402a 0,transparent 50%),#302019; }
+    .hero-bg { background:radial-gradient(ellipse at 85% 15%,#245741 0,transparent 48%),radial-gradient(ellipse at 10% 90%,#682735 0,transparent 50%),#102b23; }
     .hero-bg-img { opacity:.12; }
-    .hero-badge { color:#ffe0ac;background:#55351f;border-color:#c79758;animation:none; }
+    .hero-badge { color:#ffe0ac;background:#234d3a;border-color:#c79758;animation:none; }
     .hero-subtitle,.hero-stat .label { color:#f5e8d4; }
-    .hero .btn-primary,.nav-cta { background:#f2be71!important;color:#302019!important; }
+    .hero .btn-primary,.nav-cta { background:#f2be71!important;color:#102b23!important; }
     .hero .btn-primary:hover,.nav-cta:hover { background:#ffdb9e!important; }
     .seasonal-kicker { color:#ffd18a;text-transform:uppercase;letter-spacing:.15em;font-size:.85rem;font-weight:700;margin-bottom:18px; }
     .seasonal-message { color:#fff1da;font-family:var(--font-heading);font-size:clamp(1.5rem,4vw,2.3rem);letter-spacing:2px;margin:14px 0; }
@@ -72,17 +72,17 @@
     .fall-leaves svg { position:absolute;width:clamp(95px,15vw,180px);opacity:.65; }
     .fall-leaves svg:first-child { top:110px;left:2%;transform:rotate(-22deg); }
     .fall-leaves svg:last-child { right:2%;bottom:35px;transform:rotate(150deg); }
-    .seasonal-divider { padding:18px 20px;text-align:center;background:#624127;color:#fff0d8;font-weight:600;border-block:1px solid #bb9059;letter-spacing:.03em; }
+    .seasonal-divider { padding:18px 20px;text-align:center;background:#174b37;color:#fff0d8;font-weight:600;border-block:1px solid #c7a34f;letter-spacing:.03em; }
     .seasonal-divider span { color:#ffd18a;margin-inline:8px; }
-    .active-offers,.memberships { background:#fff4df; }
-    .offer-card,.membership-card { border-color:#e2ccb0;border-top-color:#99602a; }
-    .offer-card .offer-kicker,.offer-card .offer-price,.offer-card .offer-family,.membership-price { color:#79421e; }
+    .active-offers,.memberships { background:#fff9ed; }
+    .offer-card,.membership-card { border-color:#dfd6bc;border-top-color:#b52538; }
+    .offer-card .offer-kicker,.offer-card .offer-price,.offer-card .offer-family,.membership-price { color:#176147; }
     .offer-card .offer-note { color:#594638; }
-    .offer-card .btn:focus-visible { outline-color:#79421e; }
+    .offer-card .btn:focus-visible { outline-color:#176147; }
     .offer-grid { align-items:start; }
     .offer-card-featured .offer-flyer-link { grid-row:1 / span 8; }
     #family-fun-day .event-flyer { display:block;width:min(100%,460px);height:auto;margin:20px auto; }
-    .calendar-art-fall { padding:42px 24px;background:#624127;color:#fff0d8;text-align:center; }
+    .calendar-art-fall { padding:42px 24px;background:#174b37;color:#fff0d8;text-align:center; }
     .calendar-art-fall h3 { font-size:2.2rem;margin-bottom:12px; }
     .calendar-archive { margin-top:20px;color:#594638; }
     .calendar-archive summary { cursor:pointer;text-decoration:underline; }
@@ -91,7 +91,14 @@
     @media(max-width:768px) { .nav-links.open { display:flex;flex-direction:column;max-height:calc(100svh - 85px);overflow-y:auto; } }
     @media(max-width:600px) { .hero { padding-top:125px; } .seasonal-kicker { font-size:.72rem;letter-spacing:.1em; } .seasonal-divider { font-size:.85rem; } .fall-leaves svg:first-child { left:-38px; } }
     @media(prefers-reduced-motion:reduce) { html { scroll-behavior:auto; } *,*::before,*::after { animation:none!important;transition:none!important; } }
-  </style>
+
+    .christmas-lights {position:absolute;top:90px;left:0;width:100%;height:32px;pointer-events:none;z-index:2;background:radial-gradient(ellipse at center,#ffe6a0 0 15%,#e4bc69 17% 23%,transparent 27%) 0 0/64px 30px repeat-x;filter:drop-shadow(0 0 5px #e7c57580);border-top:2px solid #356d4d;}
+    .christmas-ornament {position:absolute;right:5%;top:125px;width:64px;height:90px;pointer-events:none;opacity:.8;z-index:1;}
+    #christmas-wonderland .event-flyer {display:block;width:min(100%,520px);height:auto;margin:20px auto;}
+    .christmas-banner {padding:32px 24px;background:linear-gradient(120deg,#123c2d,#722936);color:#fff5da;text-align:center;border-block:1px solid #c7a34f;}
+    .christmas-banner a {color:#ffe3a1;text-decoration:underline;}
+    @media(max-width:600px){.christmas-ornament{right:12px;width:40px;opacity:.4;}}
+</style>
 </head>
 <body>
 
@@ -118,6 +125,7 @@
         <li><a href="#active-offers">Holiday Special</a></li>
         <li><a href="#instructor">Instructor</a></li>
         <li><a href="#locations">Locations</a></li>
+        <li><a href="#upcoming-events">Christmas Event</a></li>
         <li><a href="#calendar">Calendar</a></li>
         <li><a href="#belts">Belt Path</a></li>
         <li><a href="#testimonials">Reviews</a></li>
@@ -138,7 +146,8 @@
       <img src="images/photo_2.jpg" alt="Moe's Sidekicks Taekwondo training floor" class="hero-bg-img">
     </div>
     <div class="tiger-stripes"></div>
-    <div class="fall-leaves" aria-hidden="true"><svg viewBox="0 0 150 180" xmlns="http://www.w3.org/2000/svg"><path d="M74 145C12 133 9 67 78 12c6 42 67 50 51 94-9 27-27 39-55 39Z" fill="#d79947"/><path d="M43 173 94 54M64 125 42 83M76 98l35-10" fill="none" stroke="#743e20" stroke-width="5"/></svg><svg viewBox="0 0 150 180" xmlns="http://www.w3.org/2000/svg"><path d="M74 145C12 133 9 67 78 12c6 42 67 50 51 94-9 27-27 39-55 39Z" fill="#d79947"/><path d="M43 173 94 54M64 125 42 83M76 98l35-10" fill="none" stroke="#743e20" stroke-width="5"/></svg></div>
+    <div class="christmas-lights" aria-hidden="true"></div>
+    <svg class="christmas-ornament" aria-hidden="true" viewBox="0 0 64 90"><path d="M32 0v25" stroke="#e7c575" stroke-width="2"/><rect x="23" y="25" width="18" height="8" rx="2" fill="#e7c575"/><circle cx="32" cy="59" r="27" fill="#b52538"/><path d="M9 48q23 16 46 0M9 68q23-16 46 0" stroke="#e7c575" stroke-width="3" fill="none"/></svg>
 
     <!-- Taegeuk symbol background -->
     <div class="hero-taegeuk">
@@ -167,7 +176,7 @@
     </div>
 
     <div class="hero-content">
-      <p class="seasonal-kicker">A season of gratitude at Moe's Sidekicks</p>
+      <p class="seasonal-kicker">Christmas spirit at Moe's Sidekicks</p>
       <div class="hero-badge">
         <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
         Best Martial Arts Studio in Merced 2024
@@ -182,7 +191,7 @@
         The loyalty of a sidekick, the heart, power &amp; strength of a tiger,
         the mind, body, and spirit of Taekwondo.
       </p>
-      <p class="seasonal-message">Strong families. Grateful hearts. Growing together.</p>
+      <p class="seasonal-message">Strong families. Bright spirits. A season to kick together.</p>
 
       <p class="hero-motto">
         "Be a good friend, let your inner tiger shine &amp; live your best journey!"
@@ -219,7 +228,7 @@
     </div>
   </section>
 
-  <div class="seasonal-divider"><span aria-hidden="true">&#10022;</span> Thankful for our Sidekicks family. Every student. Every step.<span aria-hidden="true">&#10022;</span></div>
+  <div class="seasonal-divider"><span aria-hidden="true">&#10022;</span> Holiday classes, family fun, and a little Christmas magic.<span aria-hidden="true">&#10022;</span></div>
 
   <!-- About Section -->
   <section class="about" id="about">
@@ -572,14 +581,20 @@
 
   <section class="active-offers" id="upcoming-events" aria-labelledby="events-heading">
     <div class="container">
-      <div class="section-title"><h2 id="events-heading">Upcoming Events</h2></div>
-<article class="offer-card" id="family-fun-day" style="max-width:760px;margin:auto">
-        <h3>Family Fun Day</h3>
-        <p class="offer-price"><time datetime="2026-11-21">November 21, 2026</time> · 11 AM–3 PM</p>
-        <p>Free community event at 1279 Broadway Avenue, Atwater. Bring the family for obstacle course games, arts and crafts, and kicking fun.</p>
-        <p>Free 15-minute chair or table massages for adults. Massage reservations required.</p>
-        <a href="images/family-fun-day-november-21.jpg" aria-label="View the Family Fun Day flyer at full size"><img class="event-flyer" src="images/family-fun-day-november-21.jpg" alt="Moe’s Sidekicks Family Fun Day, November 21, 2026, 11 AM–3 PM; free community event at 1279 Broadway Avenue, Atwater." loading="lazy"></a>
-        <a class="btn btn-primary" href="https://m.me/sidekicksmerced">Message Us to Reserve a Massage Time</a>
+      <div class="section-title"><h2 id="events-heading">Christmas at Sidekicks</h2></div>
+      <article class="offer-card" id="christmas-wonderland" style="max-width:860px;margin:auto">
+        <h3>Christmas Wonderland</h3>
+        <p class="offer-price"><time datetime="2026-12-12T13:00:00-08:00">Saturday, December 12, 2026</time> · 1:00–4:00 PM</p>
+        <p><strong>Inside Moe’s Sidekicks · 1279 Broadway Avenue, Atwater</strong></p>
+        <a href="images/christmas-wonderland-2026.jpg" aria-label="View the Christmas Wonderland flyer at full size"><img class="event-flyer" src="images/christmas-wonderland-2026.jpg" width="1024" height="1536" alt="Moe’s Sidekicks Christmas Wonderland flyer: December 12, 1–4 PM, family admission $10, games, crafts, treats, raffle and local vendors." loading="lazy"></a>
+        <p class="offer-price">Family admission: $10</p>
+        <p>Arrive together. Admission includes 1 treat ticket per person.</p>
+        <ul><li>Kids: decorate a board, then break it!</li><li>Obstacle courses, games, and crafts</li><li>Holiday music, treats, and local gift vendors</li><li>Taekwondo Kicking Challenge for everyone</li><li>Ty the Tiger might stop by!</li></ul>
+        <p><strong>Gift basket raffle:</strong> 5 tickets for $5 · 15 tickets for $10.</p>
+        <h4>Calling local vendors</h4>
+        <p>Only 10 spots! Arts, crafts, and family fun items. No food vendors.</p>
+        <ul><li>$30: 8′ × 8′ space + 1 chair</li><li>$50: 12′ × 12′ space + 2 chairs</li><li>Vendor setup: noon</li></ul>
+        <a class="btn btn-primary" href="https://m.me/sidekicksmerced">Ask About the Event or Reserve a Vendor Spot</a>
       </article>
     </div>
   </section>
@@ -595,7 +610,7 @@
 
       <div class="calendar-layout">
         <figure class="calendar-poster fade-in">
-          <div class="calendar-art-fall"><h3>November at Sidekicks</h3><p>Family Fun Day · November 21</p><p>Grateful to grow together.</p></div>
+          <div class="christmas-banner"><h3>Celebrate the season</h3><p>Christmas Wonderland · December 12 · 1–4 PM</p><p><a href="#christmas-wonderland">Plan your family afternoon</a></p></div>
           <a class="calendar-schedule" href="images/november-2026-calendar.jpg" target="_blank" rel="noopener" aria-label="Open the November 2026 calendar at full size"><img src="images/november-2026-calendar.jpg" width="1780" height="1376" alt="Sidekicks November 2026 calendar: Atwater and Merced classes, Tai-Chi, Ninja Core, promotion tests, November 14 gratitude project deadline, November 21 Family Fun Day, and Thanksgiving break November 26–27." loading="lazy"></a>
           <figcaption>November 2026 schedule supplied by Master Moe. Tap the calendar to read every class time and schedule exception.</figcaption>
           <details class="calendar-archive"><summary>Previous schedule: October 2026</summary><a href="images/october-2026-calendar.jpg" target="_blank" rel="noopener">View the archived October calendar</a><p>Historical schedule; October events have ended.</p></details>
@@ -628,7 +643,7 @@
           </div>
           <p class="calendar-help">Your calendar app asks you to confirm before adding the subscription. Use the November poster above for the current schedule; the feed is awaiting its November update.</p>
 
-          <div class="calendar-highlights"><h4>November highlights</h4><div class="calendar-highlight"><time datetime="2026-11-10">10</time><span><strong>Holiday Special registration deadline</strong> — $249 for a family of 2</span></div><div class="calendar-highlight"><time datetime="2026-11-21">21</time><span><strong>Family Fun Day</strong> — 11 AM–3 PM. <a href="#family-fun-day">Event details</a></span></div></div>
+          <div class="calendar-highlights"><h4>Holiday highlights</h4><div class="calendar-highlight"><time datetime="2026-12-12">12</time><span><strong>Christmas Wonderland</strong> — December 12, 1–4 PM. <a href="#christmas-wonderland">Event details</a></span></div><div class="calendar-highlight"><span><strong>$99 Christmas &amp; New Year’s Special</strong> — unlimited classes in December and January. <a href="#active-offers">See terms and availability</a></span></div></div>
         </div>
       </div>
     </div>
@@ -1123,6 +1138,6 @@
 
   <!-- Scripts -->
   <script src="js/main.js"></script>
-  <script src="js/offers.js?v=20261101-family-holiday"></script>
+  <script src="js/offers.js?v=20261122-christmas"></script>
 </body>
 </html>

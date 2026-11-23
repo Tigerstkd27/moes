@@ -1,8 +1,23 @@
 // Temporary offers stay separate from permanent enrollment and membership sections.
 const sidekicksSignupUrl = 'https://docs.google.com/forms/d/e/1FAIpQLSdlkspLxR5glkGz_iOgDIr5CWPjnzqWe6WcUtSxllFTaL0uAQ/viewform';
 const sidekicksOffers = [{
+  id: 'christmas-new-year-2026',
+  status: 'active', featured: true,
+  kicker: 'Limited to the first 10 registrations',
+  title: 'Christmas & New Year’s Special',
+  description: 'Unlimited Taekwondo classes during December 2026 and January 2027.',
+  price: 'Only $99',
+  family: '27% off each additional family member',
+  bullets: ['December 2026 & January 2027', 'Limited to the first 10 registrations', 'Each family counts as one registration'],
+  note: 'Message Master Moe to check availability, register, and confirm your class schedule. Visit us at 1279 Broadway Avenue, Atwater.',
+  image: 'images/offers/christmas-new-year-special-2026.jpg',
+  imageAlt: 'Moe’s Sidekicks Christmas and New Year’s Special: unlimited classes December 2026 and January 2027 for $99; first 10 registrations; each family counts as one registration; 27% off each additional family member.',
+  signupUrl: 'https://m.me/sidekicksmerced',
+  buttonLabel: 'Ask About the $99 Holiday Special',
+  startsAt: null, endsAt: '2027-02-01T00:00:00-08:00'
+}, {
   id: 'family-holiday-november-2026',
-  status: 'active',
+  status: 'archived',
   featured: true,
   kicker: 'Register by November 10, 2026',
   title: 'Family Holiday Special',

@@ -266,4 +266,14 @@ DTEND;VALUE=DATE:20261101
 SUMMARY:Halloween - Family Day
 DESCRIPTION:Have fun with your family and be safe.
 END:VEVENT
+BEGIN:VEVENT
+UID:christmas-wonderland-20261212@moessidekickstkd.com
+DTSTAMP:20261123T023000Z
+DTSTART;TZID=America/Los_Angeles:20261212T130000
+DTEND;TZID=America/Los_Angeles:20261212T160000
+SUMMARY:Christmas Wonderland
+LOCATION:1279 Broadway Avenue\, Atwater\, CA 95301
+DESCRIPTION:Family admission $10. Arrive together. Includes one treat
+ ticket per person. Games\, crafts\, local gift vendors and raffle.
+END:VEVENT
 END:VCALENDAR
