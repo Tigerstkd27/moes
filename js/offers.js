@@ -1,6 +1,18 @@
 // Temporary offers stay separate from permanent enrollment and membership sections.
 const sidekicksSignupUrl = 'https://docs.google.com/forms/d/e/1FAIpQLSdlkspLxR5glkGz_iOgDIr5CWPjnzqWe6WcUtSxllFTaL0uAQ/viewform';
 const sidekicksOffers = [{
+  id: 'rate-lock-2026', status: 'active', featured: true,
+  kicker: 'Register by December 31, 2026',
+  title: 'Lock In Your Rate Before 2027',
+  description: 'Membership rates are going up in 2027. Register this year to lock in current membership rates.',
+  price: 'Register now. Keep your rate.',
+  bullets: ['Register by December 31, 2026', 'Keep your rate for as long as your membership stays active', 'Message Master Moe to get started and confirm your membership rate'],
+  note: 'Applies to ongoing membership tuition. The separate $99 December–January introductory special is a limited promotional offer.',
+  image: 'images/offers/rate-lock-2026.png',
+  imageAlt: 'Moe’s Sidekicks: lock in your rate before rates go up in 2027. Register by December 31, 2026. Keep your rate for as long as your membership stays active. Message us to enroll.',
+  signupUrl: 'https://m.me/sidekicksmerced', buttonLabel: 'Message Us to Lock In Your Rate',
+  startsAt: null, endsAt: '2027-01-01T00:00:00-08:00'
+}, {
   id: 'christmas-new-year-2026',
   status: 'active', featured: true,
   kicker: 'Limited to the first 10 registrations',
