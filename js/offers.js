@@ -201,6 +201,15 @@ const sidekicksOffers = [{
       link.href = offer.signupUrl;
       link.textContent = offer.buttonLabel || 'Request Your First Lesson';
       card.append(link);
+      const emailLine = document.createElement('p');
+      emailLine.className = 'offer-email';
+      emailLine.append('Prefer email? ');
+      const email = document.createElement('a');
+      email.href = 'mailto:moessidekicks@gmail.com?subject=' + encodeURIComponent(offer.title + ' — request for information');
+      email.textContent = 'moessidekicks@gmail.com';
+      email.style.textDecoration = 'underline';
+      emailLine.append(email);
+      card.append(emailLine);
     }
     root.append(card);
   });
