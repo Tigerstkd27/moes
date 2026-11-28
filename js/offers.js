@@ -1,6 +1,19 @@
 // Temporary offers stay separate from permanent enrollment and membership sections.
 const sidekicksSignupUrl = 'https://docs.google.com/forms/d/e/1FAIpQLSdlkspLxR5glkGz_iOgDIr5CWPjnzqWe6WcUtSxllFTaL0uAQ/viewform';
 const sidekicksOffers = [{
+  id: 'pick-your-special-2026',
+  status: 'active', featured: true,
+  kicker: 'Christmas Taekwondo Special',
+  title: 'Pick Your Special',
+  description: 'Give a Christmas gift that builds confidence, focus, and skills for life.',
+  family: '50% off for an additional family member',
+  bullets: ['4 weeks for $89', '8 weeks for $149', '12 weeks for $199', 'Free uniform', 'No registration fee'],
+  image: 'images/offers/pick-your-special-2026.webp',
+  imageAlt: 'Moe’s Sidekicks Pick Your Special flyer: 4 weeks for $89, 8 weeks for $149, 12 weeks for $199, 50% off for an additional family member, free uniform and no registration fee.',
+  signupUrl: 'https://m.me/sidekicksmerced',
+  buttonLabel: 'Message Us to Pick Your Special',
+  startsAt: null, endsAt: null
+}, {
   id: 'rate-lock-2026', status: 'active', featured: true,
   kicker: 'Register by December 31, 2026',
   title: 'Lock In Your Rate Before 2027',
