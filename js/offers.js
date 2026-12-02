@@ -3,7 +3,7 @@ const sidekicksSignupUrl = 'https://docs.google.com/forms/d/e/1FAIpQLSdlkspLxR5g
 const sidekicksOffers = [{
   id: 'pick-your-special-2026',
   status: 'active', featured: true,
-  kicker: 'Christmas Taekwondo Special',
+  kicker: 'Christmas Taekwondo Special · New Students',
   title: 'Pick Your Special',
   description: 'Give a Christmas gift that builds confidence, focus, and skills for life.',
   family: '50% off for an additional family member',
@@ -20,14 +20,14 @@ const sidekicksOffers = [{
   description: 'Membership rates are going up in 2027. Register this year to lock in current membership rates.',
   price: 'Register now. Keep your rate.',
   bullets: ['Register by December 31, 2026', 'Keep your rate for as long as your membership stays active', 'Message Master Moe to get started and confirm your membership rate'],
-  note: 'Applies to ongoing membership tuition. The separate $99 December–January introductory special is a limited promotional offer.',
+  note: 'Applies to ongoing membership tuition.',
   image: 'images/offers/rate-lock-2026.png',
   imageAlt: 'Moe’s Sidekicks: lock in your rate before rates go up in 2027. Register by December 31, 2026. Keep your rate for as long as your membership stays active. Message us to enroll.',
   signupUrl: 'https://m.me/sidekicksmerced', buttonLabel: 'Message Us to Lock In Your Rate',
   startsAt: null, endsAt: '2027-01-01T00:00:00-08:00'
 }, {
   id: 'christmas-new-year-2026',
-  status: 'active', featured: true,
+  status: 'archived', featured: true,
   kicker: 'Limited to the first 10 registrations',
   title: 'Christmas & New Year’s Special',
   description: 'Unlimited Taekwondo classes during December 2026 and January 2027.',
