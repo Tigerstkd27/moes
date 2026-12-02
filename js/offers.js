@@ -1,6 +1,20 @@
 // Temporary offers stay separate from permanent enrollment and membership sections.
 const sidekicksSignupUrl = 'https://docs.google.com/forms/d/e/1FAIpQLSdlkspLxR5glkGz_iOgDIr5CWPjnzqWe6WcUtSxllFTaL0uAQ/viewform';
 const sidekicksOffers = [{
+  id: 'parade-bonus-2026',
+  status: 'active', featured: true,
+  kicker: 'Atwater Christmas Parade · New Students',
+  title: 'Parade Bonus: 4 Extra Weeks Free',
+  description: 'Choose the 8- or 12-week Christmas special and get four extra weeks of Taekwondo at no extra cost.',
+  family: '50% off additional family members',
+  bullets: ['8-week special: $149 for 12 weeks total', '12-week special: $199 for 16 weeks total', 'Free uniform', 'No registration fee'],
+  note: 'Send PARADE by Facebook message or email by Friday, Dec. 4 at 11:59 p.m. Pacific. Enroll by Monday, Dec. 7. New students only. The four-week plan is not included.',
+  image: 'images/offers/parade-bonus-2026.webp',
+  imageAlt: 'Atwater Christmas Parade bonus: four extra weeks free with the eight- or twelve-week new-student special, 50% off additional family members, free uniform and no registration fee. Claim by Friday, December 4 at 11:59 p.m.; enroll by Monday, December 7.',
+  signupUrl: 'https://m.me/sidekicksmerced',
+  buttonLabel: 'Message Us “PARADE”',
+  startsAt: '2026-12-03T21:00:00-08:00', endsAt: '2026-12-05T00:00:00-08:00'
+}, {
   id: 'pick-your-special-2026',
   status: 'active', featured: true,
   kicker: 'Christmas Taekwondo Special · New Students',
