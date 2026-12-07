@@ -1,6 +1,6 @@
 BEGIN:VCALENDAR
 VERSION:2.0
-PRODID:-//Moe's Sidekicks//October 2026 Schedule//EN
+PRODID:-//Moe's Sidekicks//Class and Event Calendar//EN
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
 X-WR-CALNAME:Moe's Sidekicks
@@ -275,5 +275,287 @@ SUMMARY:Christmas Wonderland
 LOCATION:1279 Broadway Avenue\, Atwater\, CA 95301
 DESCRIPTION:Family admission $10. Arrive together. Includes one treat
  ticket per person. Games\, crafts\, local gift vendors and raffle.
+END:VEVENT
+BEGIN:VEVENT
+UID:tigers-lab-all-20261201@moessidekickstkd.com
+DTSTAMP:20261207T021754Z
+DTSTART;TZID=America/Los_Angeles:20261201T183000
+SUMMARY:Tiger’s Lab: All ranks
+LOCATION:1279 Broadway Avenue\, Atwater\, CA 95301
+END:VEVENT
+BEGIN:VEVENT
+UID:tigers-lab-green-20261201@moessidekickstkd.com
+DTSTAMP:20261207T021754Z
+DTSTART;TZID=America/Los_Angeles:20261201T191500
+SUMMARY:Tiger’s Lab: Green belt and up
+LOCATION:1279 Broadway Avenue\, Atwater\, CA 95301
+END:VEVENT
+BEGIN:VEVENT
+UID:atwater-ages-6-8-20261202@moessidekickstkd.com
+DTSTAMP:20261207T021754Z
+DTSTART;TZID=America/Los_Angeles:20261202T174500
+SUMMARY:Atwater Taekwondo: Ages 6–8
+LOCATION:1279 Broadway Avenue\, Atwater\, CA 95301
+END:VEVENT
+BEGIN:VEVENT
+UID:atwater-ages-9plus-20261202@moessidekickstkd.com
+DTSTAMP:20261207T021754Z
+DTSTART;TZID=America/Los_Angeles:20261202T183000
+SUMMARY:Atwater Taekwondo: Ages 9+
+LOCATION:1279 Broadway Avenue\, Atwater\, CA 95301
+END:VEVENT
+BEGIN:VEVENT
+UID:atwater-adults-20261202@moessidekickstkd.com
+DTSTAMP:20261207T021754Z
+DTSTART;TZID=America/Los_Angeles:20261202T193000
+SUMMARY:Atwater Taekwondo: Adults
+LOCATION:1279 Broadway Avenue\, Atwater\, CA 95301
+END:VEVENT
+BEGIN:VEVENT
+UID:tai-chi-20261202@moessidekickstkd.com
+DTSTAMP:20261207T021754Z
+DTSTART;TZID=America/Los_Angeles:20261202T201500
+SUMMARY:Tai Chi: Adults only
+LOCATION:1279 Broadway Avenue\, Atwater\, CA 95301
+END:VEVENT
+BEGIN:VEVENT
+UID:merced-ages-4-7-20261203@moessidekickstkd.com
+DTSTAMP:20261207T021754Z
+DTSTART;TZID=America/Los_Angeles:20261203T173000
+SUMMARY:Merced Taekwondo: Ages 4–7
+LOCATION:Ultra Dance with Ana\, 3061 College Green Drive Suite D\, Merced\,
+  CA 95348
+END:VEVENT
+BEGIN:VEVENT
+UID:merced-ages-8plus-20261203@moessidekickstkd.com
+DTSTAMP:20261207T021754Z
+DTSTART;TZID=America/Los_Angeles:20261203T181500
+SUMMARY:Merced Taekwondo: Ages 8+
+LOCATION:Ultra Dance with Ana\, 3061 College Green Drive Suite D\, Merced\,
+  CA 95348
+END:VEVENT
+BEGIN:VEVENT
+UID:family-class-20261204@moessidekickstkd.com
+DTSTAMP:20261207T021754Z
+DTSTART;TZID=America/Los_Angeles:20261204T171500
+SUMMARY:Atwater Family Class: Ages 6+
+LOCATION:1279 Broadway Avenue\, Atwater\, CA 95301
+END:VEVENT
+BEGIN:VEVENT
+UID:atwater-christmas-parade-20261204@moessidekickstkd.com
+DTSTAMP:20261207T021754Z
+DTSTART;TZID=America/Los_Angeles:20261204T180000
+SUMMARY:Atwater Christmas Parade
+LOCATION:Downtown Atwater\, CA
+END:VEVENT
+BEGIN:VEVENT
+UID:tai-chi-20261205@moessidekickstkd.com
+DTSTAMP:20261207T021754Z
+DTSTART;TZID=America/Los_Angeles:20261205T091500
+SUMMARY:Tai Chi: Adults only
+LOCATION:1279 Broadway Avenue\, Atwater\, CA 95301
+END:VEVENT
+BEGIN:VEVENT
+UID:morning-taekwondo-20261205@moessidekickstkd.com
+DTSTAMP:20261207T021754Z
+DTSTART;TZID=America/Los_Angeles:20261205T100000
+SUMMARY:Saturday Morning Taekwondo: Ages 4+
+LOCATION:1279 Broadway Avenue\, Atwater\, CA 95301
+END:VEVENT
+BEGIN:VEVENT
+UID:atwater-ages-4-8-20261207@moessidekickstkd.com
+DTSTAMP:20261207T021754Z
+DTSTART;TZID=America/Los_Angeles:20261207T174500
+SUMMARY:Atwater Taekwondo: Ages 4–8
+LOCATION:1279 Broadway Avenue\, Atwater\, CA 95301
+END:VEVENT
+BEGIN:VEVENT
+UID:atwater-ages-9-12-20261207@moessidekickstkd.com
+DTSTAMP:20261207T021754Z
+DTSTART;TZID=America/Los_Angeles:20261207T183000
+SUMMARY:Atwater Taekwondo: Ages 9–12
+LOCATION:1279 Broadway Avenue\, Atwater\, CA 95301
+END:VEVENT
+BEGIN:VEVENT
+UID:atwater-ages-13plus-20261207@moessidekickstkd.com
+DTSTAMP:20261207T021754Z
+DTSTART;TZID=America/Los_Angeles:20261207T193000
+SUMMARY:Atwater Taekwondo: Ages 13+
+LOCATION:1279 Broadway Avenue\, Atwater\, CA 95301
+END:VEVENT
+BEGIN:VEVENT
+UID:tigers-lab-all-20261208@moessidekickstkd.com
+DTSTAMP:20261207T021754Z
+DTSTART;TZID=America/Los_Angeles:20261208T183000
+SUMMARY:Tiger’s Lab: All ranks
+LOCATION:1279 Broadway Avenue\, Atwater\, CA 95301
+END:VEVENT
+BEGIN:VEVENT
+UID:tigers-lab-green-20261208@moessidekickstkd.com
+DTSTAMP:20261207T021754Z
+DTSTART;TZID=America/Los_Angeles:20261208T191500
+SUMMARY:Tiger’s Lab: Green belt and up
+LOCATION:1279 Broadway Avenue\, Atwater\, CA 95301
+END:VEVENT
+BEGIN:VEVENT
+UID:atwater-ages-6-8-20261209@moessidekickstkd.com
+DTSTAMP:20261207T021754Z
+DTSTART;TZID=America/Los_Angeles:20261209T174500
+SUMMARY:Atwater Taekwondo: Ages 6–8
+LOCATION:1279 Broadway Avenue\, Atwater\, CA 95301
+END:VEVENT
+BEGIN:VEVENT
+UID:atwater-ages-9plus-20261209@moessidekickstkd.com
+DTSTAMP:20261207T021754Z
+DTSTART;TZID=America/Los_Angeles:20261209T183000
+SUMMARY:Atwater Taekwondo: Ages 9+
+LOCATION:1279 Broadway Avenue\, Atwater\, CA 95301
+END:VEVENT
+BEGIN:VEVENT
+UID:atwater-adults-20261209@moessidekickstkd.com
+DTSTAMP:20261207T021754Z
+DTSTART;TZID=America/Los_Angeles:20261209T193000
+SUMMARY:Atwater Taekwondo: Adults
+LOCATION:1279 Broadway Avenue\, Atwater\, CA 95301
+END:VEVENT
+BEGIN:VEVENT
+UID:merced-ages-4-7-20261210@moessidekickstkd.com
+DTSTAMP:20261207T021754Z
+DTSTART;TZID=America/Los_Angeles:20261210T173000
+SUMMARY:Merced Taekwondo: Ages 4–7
+LOCATION:Ultra Dance with Ana\, 3061 College Green Drive Suite D\, Merced\,
+  CA 95348
+END:VEVENT
+BEGIN:VEVENT
+UID:merced-ages-8plus-20261210@moessidekickstkd.com
+DTSTAMP:20261207T021754Z
+DTSTART;TZID=America/Los_Angeles:20261210T181500
+SUMMARY:Merced Taekwondo: Ages 8+
+LOCATION:Ultra Dance with Ana\, 3061 College Green Drive Suite D\, Merced\,
+  CA 95348
+END:VEVENT
+BEGIN:VEVENT
+UID:family-class-20261211@moessidekickstkd.com
+DTSTAMP:20261207T021754Z
+DTSTART;TZID=America/Los_Angeles:20261211T181500
+SUMMARY:Atwater Family Class: Ages 6+
+LOCATION:1279 Broadway Avenue\, Atwater\, CA 95301
+END:VEVENT
+BEGIN:VEVENT
+UID:atwater-ages-4-8-20261214@moessidekickstkd.com
+DTSTAMP:20261207T021754Z
+DTSTART;TZID=America/Los_Angeles:20261214T174500
+SUMMARY:Atwater Taekwondo: Ages 4–8
+LOCATION:1279 Broadway Avenue\, Atwater\, CA 95301
+END:VEVENT
+BEGIN:VEVENT
+UID:atwater-ages-9-12-20261214@moessidekickstkd.com
+DTSTAMP:20261207T021754Z
+DTSTART;TZID=America/Los_Angeles:20261214T183000
+SUMMARY:Atwater Taekwondo: Ages 9–12
+LOCATION:1279 Broadway Avenue\, Atwater\, CA 95301
+END:VEVENT
+BEGIN:VEVENT
+UID:atwater-ages-13plus-20261214@moessidekickstkd.com
+DTSTAMP:20261207T021754Z
+DTSTART;TZID=America/Los_Angeles:20261214T193000
+SUMMARY:Atwater Taekwondo: Ages 13+
+LOCATION:1279 Broadway Avenue\, Atwater\, CA 95301
+END:VEVENT
+BEGIN:VEVENT
+UID:tigers-lab-all-20261215@moessidekickstkd.com
+DTSTAMP:20261207T021754Z
+DTSTART;TZID=America/Los_Angeles:20261215T183000
+SUMMARY:Tiger’s Lab: All ranks
+LOCATION:1279 Broadway Avenue\, Atwater\, CA 95301
+END:VEVENT
+BEGIN:VEVENT
+UID:tigers-lab-green-20261215@moessidekickstkd.com
+DTSTAMP:20261207T021754Z
+DTSTART;TZID=America/Los_Angeles:20261215T191500
+SUMMARY:Tiger’s Lab: Green belt and up
+LOCATION:1279 Broadway Avenue\, Atwater\, CA 95301
+END:VEVENT
+BEGIN:VEVENT
+UID:atwater-ages-6-8-20261216@moessidekickstkd.com
+DTSTAMP:20261207T021754Z
+DTSTART;TZID=America/Los_Angeles:20261216T174500
+SUMMARY:Atwater Taekwondo: Ages 6–8
+LOCATION:1279 Broadway Avenue\, Atwater\, CA 95301
+END:VEVENT
+BEGIN:VEVENT
+UID:atwater-ages-9plus-20261216@moessidekickstkd.com
+DTSTAMP:20261207T021754Z
+DTSTART;TZID=America/Los_Angeles:20261216T183000
+SUMMARY:Atwater Taekwondo: Ages 9+
+LOCATION:1279 Broadway Avenue\, Atwater\, CA 95301
+END:VEVENT
+BEGIN:VEVENT
+UID:atwater-adults-20261216@moessidekickstkd.com
+DTSTAMP:20261207T021754Z
+DTSTART;TZID=America/Los_Angeles:20261216T193000
+SUMMARY:Atwater Taekwondo: Adults
+LOCATION:1279 Broadway Avenue\, Atwater\, CA 95301
+END:VEVENT
+BEGIN:VEVENT
+UID:tai-chi-20261216@moessidekickstkd.com
+DTSTAMP:20261207T021754Z
+DTSTART;TZID=America/Los_Angeles:20261216T201500
+SUMMARY:Tai Chi: Adults only
+LOCATION:1279 Broadway Avenue\, Atwater\, CA 95301
+END:VEVENT
+BEGIN:VEVENT
+UID:merced-ages-4-7-20261217@moessidekickstkd.com
+DTSTAMP:20261207T021754Z
+DTSTART;TZID=America/Los_Angeles:20261217T173000
+SUMMARY:Merced Taekwondo: Ages 4–7
+LOCATION:Ultra Dance with Ana\, 3061 College Green Drive Suite D\, Merced\,
+  CA 95348
+END:VEVENT
+BEGIN:VEVENT
+UID:merced-ages-8plus-20261217@moessidekickstkd.com
+DTSTAMP:20261207T021754Z
+DTSTART;TZID=America/Los_Angeles:20261217T181500
+SUMMARY:Merced Taekwondo: Ages 8+
+LOCATION:Ultra Dance with Ana\, 3061 College Green Drive Suite D\, Merced\,
+  CA 95348
+END:VEVENT
+BEGIN:VEVENT
+UID:sidekicks-christmas-party-20261218@moessidekickstkd.com
+DTSTAMP:20261207T021754Z
+DTSTART;TZID=America/Los_Angeles:20261218T180000
+DTEND;TZID=America/Los_Angeles:20261218T200000
+SUMMARY:Sidekicks Family Christmas Party (active members only)
+LOCATION:1279 Broadway Avenue\, Atwater\, CA 95301
+DESCRIPTION:Active Sidekicks members only.
+END:VEVENT
+BEGIN:VEVENT
+UID:tai-chi-20261219@moessidekickstkd.com
+DTSTAMP:20261207T021754Z
+DTSTART;TZID=America/Los_Angeles:20261219T091500
+SUMMARY:Tai Chi: Adults only
+LOCATION:1279 Broadway Avenue\, Atwater\, CA 95301
+END:VEVENT
+BEGIN:VEVENT
+UID:atwater-ages-4-8-20261221@moessidekickstkd.com
+DTSTAMP:20261207T021754Z
+DTSTART;TZID=America/Los_Angeles:20261221T174500
+SUMMARY:Atwater Taekwondo: Ages 4–8
+LOCATION:1279 Broadway Avenue\, Atwater\, CA 95301
+END:VEVENT
+BEGIN:VEVENT
+UID:atwater-ages-9plus-20261221@moessidekickstkd.com
+DTSTAMP:20261207T021754Z
+DTSTART;TZID=America/Los_Angeles:20261221T183000
+SUMMARY:Atwater Taekwondo: Ages 9+
+LOCATION:1279 Broadway Avenue\, Atwater\, CA 95301
+END:VEVENT
+BEGIN:VEVENT
+UID:black-belt-night-20261222@moessidekickstkd.com
+DTSTAMP:20261207T021754Z
+DTSTART;TZID=America/Los_Angeles:20261222T180000
+SUMMARY:Black Belt Night (active members only)
+LOCATION:1279 Broadway Avenue\, Atwater\, CA 95301
+DESCRIPTION:Active Sidekicks members only.
 END:VEVENT
 END:VCALENDAR
