@@ -558,4 +558,20 @@ SUMMARY:Black Belt Night (active members only)
 LOCATION:1279 Broadway Avenue\, Atwater\, CA 95301
 DESCRIPTION:Active Sidekicks members only.
 END:VEVENT
+BEGIN:VEVENT
+UID:atwater-ages-4-8-20261228@moessidekickstkd.com
+DTSTAMP:20261207T021831Z
+DTSTART;TZID=America/Los_Angeles:20261228T174500
+SUMMARY:Atwater Taekwondo: Ages 4-8
+LOCATION:1279 Broadway Avenue\, Atwater\, CA 95301
+DESCRIPTION:Special winter break class.
+END:VEVENT
+BEGIN:VEVENT
+UID:atwater-ages-9plus-20261228@moessidekickstkd.com
+DTSTAMP:20261207T021831Z
+DTSTART;TZID=America/Los_Angeles:20261228T183000
+SUMMARY:Atwater Taekwondo: Ages 9+
+LOCATION:1279 Broadway Avenue\, Atwater\, CA 95301
+DESCRIPTION:Special winter break class.
+END:VEVENT
 END:VCALENDAR
