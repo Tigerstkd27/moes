@@ -2,7 +2,7 @@
 const sidekicksSignupUrl = 'https://docs.google.com/forms/d/e/1FAIpQLSdlkspLxR5glkGz_iOgDIr5CWPjnzqWe6WcUtSxllFTaL0uAQ/viewform';
 const sidekicksOffers = [{
   id: 'parade-bonus-2026',
-  status: 'active', featured: true,
+  status: 'archived', featured: true,
   kicker: 'Atwater Christmas Parade · New Students',
   title: 'Parade Bonus: 4 Extra Weeks Free',
   description: 'Choose the 8- or 12-week Christmas special and get four extra weeks of Taekwondo at no extra cost.',
@@ -26,7 +26,8 @@ const sidekicksOffers = [{
   imageAlt: 'Moe’s Sidekicks Pick Your Special flyer: 4 weeks for $89, 8 weeks for $149, 12 weeks for $199, 50% off for an additional family member, free uniform and no registration fee.',
   signupUrl: 'https://m.me/sidekicksmerced',
   buttonLabel: 'Message Us to Pick Your Special',
-  startsAt: null, endsAt: null
+  note: 'Christmas offer ends Sunday, December 13, 2026 at 11:59 p.m. Pacific.',
+  startsAt: null, endsAt: '2026-12-14T00:00:00-08:00'
 }, {
   id: 'rate-lock-2026', status: 'active', featured: true,
   kicker: 'Register by December 31, 2026',
@@ -160,7 +161,9 @@ const sidekicksOffers = [{
   if (!root) return;
   const preview = ['localhost', '127.0.0.1'].includes(location.hostname);
   const now = Date.now();
+  // This section is the Holiday Special, not the full enrollment catalog.
   const shown = sidekicksOffers.filter(offer => {
+    if (offer.id !== 'pick-your-special-2026') return false;
     if (preview && offer.status === 'draft') return true;
     return offer.status === 'active' && /^https:\/\//.test(offer.signupUrl)
       && (!offer.startsAt || now >= Date.parse(offer.startsAt))
