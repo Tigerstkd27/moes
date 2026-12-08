@@ -29,6 +29,20 @@ const sidekicksOffers = [{
   note: 'Christmas offer ends Sunday, December 13, 2026 at 11:59 p.m. Pacific.',
   startsAt: null, endsAt: '2026-12-14T00:00:00-08:00'
 }, {
+  id: 'kick-off-2027',
+  status: 'active', featured: true,
+  kicker: 'New Year Taekwondo Special · New Students',
+  title: 'Kick Off 2027 with Sidekicks!',
+  description: 'New year. New goals. Let’s get moving.',
+  price: '6 weeks for $129',
+  family: 'Add a second new student from the same family for just $27 ($156 total for two).',
+  bullets: ['New students only', 'Start in January 2027', 'Free uniform', 'No registration fee'],
+  image: 'images/offers/new-year-2027.webp',
+  imageAlt: 'Kick Off 2027 with Sidekicks Taekwondo: new students start in January. Six weeks for $129, free uniform, no registration fee. Add a second family member for $27. Message NEW YEAR to get started.',
+  signupUrl: 'https://m.me/sidekicksmerced',
+  buttonLabel: 'Message Us “NEW YEAR”',
+  startsAt: '2026-12-14T00:00:00-08:00', endsAt: null
+}, {
   id: 'rate-lock-2026', status: 'active', featured: true,
   kicker: 'Register by December 31, 2026',
   title: 'Lock In Your Rate Before 2027',
@@ -161,9 +175,9 @@ const sidekicksOffers = [{
   if (!root) return;
   const preview = ['localhost', '127.0.0.1'].includes(location.hostname);
   const now = Date.now();
-  // This section is the Holiday Special, not the full enrollment catalog.
+  // Only the scheduled seasonal offers appear in this section.
   const shown = sidekicksOffers.filter(offer => {
-    if (offer.id !== 'pick-your-special-2026') return false;
+    if (!['pick-your-special-2026', 'kick-off-2027'].includes(offer.id)) return false;
     if (preview && offer.status === 'draft') return true;
     return offer.status === 'active' && /^https:\/\//.test(offer.signupUrl)
       && (!offer.startsAt || now >= Date.parse(offer.startsAt))
