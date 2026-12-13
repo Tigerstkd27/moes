@@ -26,8 +26,8 @@ const sidekicksOffers = [{
   imageAlt: 'Moe’s Sidekicks Pick Your Special flyer: 4 weeks for $89, 8 weeks for $149, 12 weeks for $199, 50% off for an additional family member, free uniform and no registration fee.',
   signupUrl: 'https://m.me/sidekicksmerced',
   buttonLabel: 'Message Us to Pick Your Special',
-  note: 'Christmas offer ends Sunday, December 13, 2026 at 11:59 p.m. Pacific.',
-  startsAt: null, endsAt: '2026-12-14T00:00:00-08:00'
+  note: 'Extended through Monday, December 14, 2026 at 11:59 p.m. Pacific.',
+  startsAt: null, endsAt: '2026-12-15T00:00:00-08:00'
 }, {
   id: 'kick-off-2027',
   status: 'active', featured: true,
@@ -41,7 +41,7 @@ const sidekicksOffers = [{
   imageAlt: 'Kick Off 2027 with Sidekicks Taekwondo: new students start in January. Six weeks for $129, free uniform, no registration fee. Add a second family member for $27. Message NEW YEAR to get started.',
   signupUrl: 'https://m.me/sidekicksmerced',
   buttonLabel: 'Message Us “NEW YEAR”',
-  startsAt: '2026-12-14T00:00:00-08:00', endsAt: null
+  startsAt: '2026-12-15T00:00:00-08:00', endsAt: null
 }, {
   id: 'rate-lock-2026', status: 'active', featured: true,
   kicker: 'Register by December 31, 2026',
