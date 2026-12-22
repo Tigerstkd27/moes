@@ -552,11 +552,13 @@ LOCATION:1279 Broadway Avenue\, Atwater\, CA 95301
 END:VEVENT
 BEGIN:VEVENT
 UID:black-belt-night-20261222@moessidekickstkd.com
-DTSTAMP:20261207T021754Z
+DTSTAMP:20261222T202800Z
+SEQUENCE:1
+STATUS:CANCELLED
 DTSTART;TZID=America/Los_Angeles:20261222T180000
-SUMMARY:Black Belt Night (active members only)
+SUMMARY:Black Belt Night - POSTPONED (active members only)
 LOCATION:1279 Broadway Avenue\, Atwater\, CA 95301
-DESCRIPTION:Active Sidekicks members only.
+DESCRIPTION:Postponed. New date to be announced. Active members only.
 END:VEVENT
 BEGIN:VEVENT
 UID:atwater-ages-4-8-20261228@moessidekickstkd.com
