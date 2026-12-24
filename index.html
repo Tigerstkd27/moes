@@ -27,7 +27,15 @@
     .membership-price span { font-size: 1rem; font-weight: 400; color: #514758; }
     .membership-card p { margin-bottom: 14px; }
     .membership-note { text-align: center; max-width: 750px; margin: 28px auto 0; }
-    @media(max-width: 760px) { .membership-grid { grid-template-columns: 1fr; } }
+    .memberships [hidden], #rate-lock-banner[hidden] { display: none !important; }
+    .membership-grid.membership-grid-2027 { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+    .membership-grid-2027 .membership-card { display: flex; flex-direction: column; padding: 22px; }
+    .membership-grid-2027 .membership-card .btn { margin-top: auto; align-self: flex-start; }
+    .membership-family-savings { margin: 28px auto 0; max-width: 850px; padding: 20px; border: 1px solid #dfd6bc; border-radius: 14px; background: #fff; text-align: center; }
+    .membership-family-savings h3 { margin-bottom: 8px; }
+    .membership-family-savings strong { color: #176147; }
+    @media(max-width: 1100px) { .membership-grid.membership-grid-2027 { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+    @media(max-width: 760px) { .membership-grid, .membership-grid.membership-grid-2027 { grid-template-columns: 1fr; } }
   </style>
   <style id="offer-styles">
     .active-offers { padding: 75px 0; background: #f3eaf7; }
@@ -229,7 +237,7 @@
     </div>
   </section>
 
-  <div class="seasonal-divider"><span aria-hidden="true">&#10022;</span> Register by December 31 to lock in your membership rate before 2027. <a href="#contact" style="color:inherit;text-decoration:underline">Ask about the rate lock</a><span aria-hidden="true">&#10022;</span></div>
+  <div class="seasonal-divider" id="rate-lock-banner"><span aria-hidden="true">&#10022;</span> Register by December 31 to lock in your membership rate before 2027. <a href="#contact" style="color:inherit;text-decoration:underline">Ask about the rate lock</a><span aria-hidden="true">&#10022;</span></div>
 
   <!-- About Section -->
   <section class="about" id="about">
@@ -415,6 +423,7 @@
         <h2 id="membership-heading">Choose Your Membership</h2>
         <p>Month-to-month Taekwondo training. Every tier includes access to age-appropriate classes in Atwater and Merced.</p>
       </div>
+      <div id="membership-rates-2026">
       <div class="membership-grid">
         <article class="membership-card">
           <h3>Basic</h3>
@@ -439,6 +448,45 @@
         </article>
       </div>
       <p class="membership-note">Additional family members receive 20–40% off. Paid-in-full specials are available when paying in advance. Contact Master Moe for family pricing, paid-in-full specials, class placement, and details about additional costs such as belt testing.</p>
+      </div>
+      <div id="membership-rates-2027" hidden>
+        <div class="membership-grid membership-grid-2027">
+          <article class="membership-card">
+            <h3>Limited</h3>
+            <p class="membership-price">$80 <span>/ month</span></p>
+            <p><strong>Up to 2 classes per month</strong></p>
+            <p>A temporary option for busy, chaotic, or financially challenging months. Stay active with Sidekicks while you take care of life, then return to Basic or higher when you&#39;re ready.</p>
+            <a class="btn btn-primary" href="#contact">Ask About Limited</a>
+          </article>
+          <article class="membership-card">
+            <h3>Basic</h3>
+            <p class="membership-price">$120 <span>/ month</span></p>
+            <p><strong>Up to 4 classes per month</strong></p>
+            <p>A lighter schedule to keep training part of your routine.</p>
+            <a class="btn btn-primary" href="#contact">Ask About Basic</a>
+          </article>
+          <article class="membership-card">
+            <h3>Excellence</h3>
+            <p class="membership-price">$155 <span>/ month</span></p>
+            <p><strong>Up to 8 classes per month</strong></p>
+            <p>Build a steady training routine with more time to practice.</p>
+            <a class="btn btn-primary" href="#contact">Ask About Excellence</a>
+          </article>
+          <article class="membership-card">
+            <h3>Ignite</h3>
+            <p class="membership-price">$175 <span>/ month</span></p>
+            <p><strong>Unlimited classes per month</strong></p>
+            <p>Make the most of the available Taekwondo schedule.</p>
+            <a class="btn btn-primary" href="#contact">Ask About Ignite</a>
+          </article>
+        </div>
+        <div class="membership-family-savings">
+          <h3>Bigger Family Savings!</h3>
+          <p><strong>25% OFF</strong> the second family member &nbsp; | &nbsp; <strong>50% OFF</strong> the third and each additional family member.</p>
+        </div>
+        <p class="membership-note">2027 rates for new memberships. Already an active member with a locked-in rate? Contact Master Moe to confirm your membership rate. Paid-in-full specials are available when paying in advance. Ask about family pricing, class placement, and additional costs such as belt testing.</p>
+      </div>
+      <noscript><p class="membership-note">Please contact Master Moe to confirm current membership rates.</p></noscript>
     </div>
   </section>
 
@@ -1171,5 +1219,27 @@
   <!-- Scripts -->
   <script src="js/main.js"></script>
   <script src="js/offers.js?v=20261213-monday-extension"></script>
+  <script id="membership-rate-rollover">
+    (function () {
+      // Midnight January 1, 2027 in Atwater, California (Pacific Standard Time).
+      const effectiveAt = Date.parse('2027-01-01T00:00:00-08:00');
+      const oldRates = document.getElementById('membership-rates-2026');
+      const newRates = document.getElementById('membership-rates-2027');
+      const rateLockBanner = document.getElementById('rate-lock-banner');
+      let timer;
+      function refreshRates() {
+        const remaining = effectiveAt - Date.now();
+        const is2027 = remaining <= 0;
+        oldRates.hidden = is2027;
+        newRates.hidden = !is2027;
+        if (rateLockBanner) rateLockBanner.hidden = is2027;
+        clearTimeout(timer);
+        if (!is2027) timer = setTimeout(refreshRates, Math.min(remaining, 2147483647));
+      }
+      refreshRates();
+      document.addEventListener('visibilitychange', refreshRates);
+      window.addEventListener('pageshow', refreshRates);
+    }());
+  </script>
 </body>
 </html>
