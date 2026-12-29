@@ -30,7 +30,7 @@ const sidekicksOffers = [{
   startsAt: null, endsAt: '2026-12-15T00:00:00-08:00'
 }, {
   id: 'kick-off-2027',
-  status: 'active', featured: true,
+  status: 'archived', featured: true,
   kicker: 'New Year Taekwondo Special · New Students',
   title: 'Kick Off 2027 with Sidekicks!',
   description: 'New year. New goals. Let’s get moving.',
@@ -44,7 +44,7 @@ const sidekicksOffers = [{
   startsAt: '2026-12-15T00:00:00-08:00', endsAt: '2027-01-01T00:00:00-08:00'
 }, {
   id: 'new-student-january-2027',
-  status: 'active', featured: true,
+  status: 'active', featured: true, previewBeforeStart: true,
   kicker: '2027 New Year · New Students',
   title: 'New Year New Student Special',
   description: 'New year. New goals. Start your Taekwondo journey with Sidekicks!',
@@ -190,12 +190,13 @@ const sidekicksOffers = [{
   if (!root) return;
   const preview = ['localhost', '127.0.0.1'].includes(location.hostname);
   const now = Date.now();
+  const isComingSoon = offer => offer.previewBeforeStart && offer.startsAt && now < Date.parse(offer.startsAt);
   // Only the scheduled seasonal offers appear in this section.
   const shown = sidekicksOffers.filter(offer => {
-    if (!['pick-your-special-2026', 'kick-off-2027', 'new-student-january-2027'].includes(offer.id)) return false;
+    if (!['pick-your-special-2026', 'new-student-january-2027'].includes(offer.id)) return false;
     if (preview && offer.status === 'draft') return true;
     return offer.status === 'active' && /^https:\/\//.test(offer.signupUrl)
-      && (!offer.startsAt || now >= Date.parse(offer.startsAt))
+      && (!offer.startsAt || now >= Date.parse(offer.startsAt) || isComingSoon(offer))
       && (!offer.endsAt || now < Date.parse(offer.endsAt));
   });
   if (!shown.length) {
@@ -218,7 +219,7 @@ const sidekicksOffers = [{
     const heading = document.createElement('div');
     const kicker = document.createElement('p');
     kicker.className = 'offer-kicker';
-    kicker.textContent = offer.kicker;
+    kicker.textContent = isComingSoon(offer) ? 'Coming January 1 · New Students' : offer.kicker;
     const title = document.createElement('h3');
     title.textContent = offer.title;
     heading.append(kicker, title);
@@ -251,10 +252,14 @@ const sidekicksOffers = [{
       list.append(item);
     });
     card.append(list);
-    paragraph(offer.note, 'offer-note');
-    if (offer.status === 'draft') {
+    if (isComingSoon(offer)) {
+      paragraph('Preview only: new enrollment opens January 1, 2027. Regular classes resume January 4.', 'offer-note');
+      paragraph('Check back January 1 to register!', 'offer-family');
+    } else if (offer.status === 'draft') {
+      paragraph(offer.note, 'offer-note');
       paragraph('Local draft — signup form and offer terms are being finalized.', 'offer-note');
     } else {
+      paragraph(offer.note, 'offer-note');
       const link = document.createElement('a');
       link.className = 'btn btn-primary';
       link.href = offer.signupUrl;
