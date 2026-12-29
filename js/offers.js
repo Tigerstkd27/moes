@@ -41,7 +41,22 @@ const sidekicksOffers = [{
   imageAlt: 'Kick Off 2027 with Sidekicks Taekwondo: new students start in January. Six weeks for $129, free uniform, no registration fee. Add a second family member for $27. Message NEW YEAR to get started.',
   signupUrl: 'https://m.me/sidekicksmerced',
   buttonLabel: 'Message Us “NEW YEAR”',
-  startsAt: '2026-12-15T00:00:00-08:00', endsAt: null
+  startsAt: '2026-12-15T00:00:00-08:00', endsAt: '2027-01-01T00:00:00-08:00'
+}, {
+  id: 'new-student-january-2027',
+  status: 'active', featured: true,
+  kicker: '2027 New Year · New Students',
+  title: 'New Year New Student Special',
+  description: 'New year. New goals. Start your Taekwondo journey with Sidekicks!',
+  price: '4 weeks for $99',
+  family: 'Add a second new student from the same family for just $27 ($126 total for two).',
+  bullets: ['New students only', 'Free uniforms', 'No registration fees'],
+  note: 'Available starting January 1, 2027. Message Master Moe to confirm your first class and register.',
+  image: 'images/offers/new-student-january-2027.webp',
+  imageAlt: '2027 New Year New Student Special: starting January 1, four weeks for $99, add a family member for $27, free uniforms, no registration fees.',
+  signupUrl: 'https://m.me/sidekicksmerced',
+  buttonLabel: 'Message Us “NEW YEAR”',
+  startsAt: '2027-01-01T00:00:00-08:00', endsAt: null
 }, {
   id: 'rate-lock-2026', status: 'active', featured: true,
   kicker: 'Register by December 31, 2026',
@@ -177,7 +192,7 @@ const sidekicksOffers = [{
   const now = Date.now();
   // Only the scheduled seasonal offers appear in this section.
   const shown = sidekicksOffers.filter(offer => {
-    if (!['pick-your-special-2026', 'kick-off-2027'].includes(offer.id)) return false;
+    if (!['pick-your-special-2026', 'kick-off-2027', 'new-student-january-2027'].includes(offer.id)) return false;
     if (preview && offer.status === 'draft') return true;
     return offer.status === 'active' && /^https:\/\//.test(offer.signupUrl)
       && (!offer.startsAt || now >= Date.parse(offer.startsAt))
