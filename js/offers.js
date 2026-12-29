@@ -51,9 +51,9 @@ const sidekicksOffers = [{
   price: '4 weeks for $99',
   family: 'Add a second new student from the same family for just $27 ($126 total for two).',
   bullets: ['New students only', 'Free uniforms', 'No registration fees'],
-  note: 'Available starting January 1, 2027. Message Master Moe to confirm your first class and register.',
+  note: 'New enrollment starts January 1, 2027. Regular classes resume January 4. Message Master Moe to confirm your first class and register.',
   image: 'images/offers/new-student-january-2027.webp',
-  imageAlt: '2027 New Year New Student Special: starting January 1, four weeks for $99, add a family member for $27, free uniforms, no registration fees.',
+  imageAlt: '2027 New Year New Student Special: new enrollment starts January 1, four weeks for $99, add a family member for $27, free uniforms, no registration fees.',
   signupUrl: 'https://m.me/sidekicksmerced',
   buttonLabel: 'Message Us “NEW YEAR”',
   startsAt: '2027-01-01T00:00:00-08:00', endsAt: null
